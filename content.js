@@ -34,9 +34,10 @@ const TEXT = {
     nav: { projects: "Projetos", about: "Sobre mim", skills: "Competências", contact: "Contacto" },
     intro: "Construo agentes de inteligência artificial que usam ferramentas a sério, com testes e com uma pessoa a aprovar o que é sensível.",
     about: [
-      "Programo desde os 14 anos. Comecei em BASIC, num ZX Spectrum, e nunca mais parei: em todos os trabalhos acabei por pôr o computador a fazer o que se fazia à mão.",
-      "Na Casa da Moeda passei o planeamento da produção do papel para o computador e cheguei a chefe de divisão de Planeamento e Controlo de Qualidade. Depois dirigi um hotel, tive lojas de informática e fiz websites e manuais técnicos.",
-      "Chefiar cerca de 300 pessoas ensinou-me a dar instruções claras, a escolher quem faz cada tarefa, a verificar o resultado e a decidir. É assim que hoje trabalho com modelos de inteligência artificial.",
+      "Hoje construo agentes de inteligência artificial e automações: ligo modelos a ferramentas reais, ponho travões no que é sensível e testo antes de dizer que funciona.",
+      "Grande parte da minha vida foi a chefiar pessoas, em áreas muito diferentes. Isso ensinou-me a dar instruções claras, a escolher quem faz cada tarefa, a verificar o resultado e a decidir. É assim que hoje trabalho com modelos de inteligência artificial.",
+      "Antes disso tive lojas de informática, fiz websites e manuais técnicos, dirigi um parque de campismo e um hotel, e comecei na Imprensa Nacional-Casa da Moeda.",
+      "O fio que liga tudo é a informática: programo desde os 14 anos e em todos os trabalhos acabei por pôr o computador a fazer o que se fazia à mão.",
       "Trabalho bem sozinho e à distância, a partir da região de Óbidos.",
     ],
     skills: [
@@ -52,9 +53,10 @@ const TEXT = {
     nav: { projects: "Projects", about: "About me", skills: "Skills", contact: "Contact" },
     intro: "I build AI agents that work with real tools, with tests and a person approving anything sensitive.",
     about: [
-      "I have been programming since I was 14. I started in BASIC on a ZX Spectrum and never stopped: in every job I ended up making the computer do what was being done by hand.",
-      "At Portugal's national mint I moved production planning from paper to the computer and became head of the Planning and Quality Control division. Later I directed a hotel, ran computer shops and made websites and technical manuals.",
-      "Leading about 300 people taught me to give clear instructions, choose who does each task, check the result and decide. That is how I work with AI models today.",
+      "Today I build AI agents and automations: I connect models to real tools, put brakes on anything sensitive and test before saying it works.",
+      "I have spent a large part of my life leading people, in very different fields. It taught me to give clear instructions, choose who does each task, check the result and decide. That is how I work with AI models today.",
+      "Before that I ran computer shops, made websites and technical manuals, directed a campsite and a hotel, and started out at Portugal's national mint.",
+      "The thread through all of it is computing: I have been programming since I was 14, and in every job I ended up making the computer do what was being done by hand.",
       "I work well on my own and remotely, from the Óbidos area in Portugal.",
     ],
     skills: [
