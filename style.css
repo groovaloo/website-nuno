@@ -1,0 +1,56 @@
+:root {
+  --ink: #111; --soft: #555; --line: #e4e4e4; --paper: #fff;
+  --sans: system-ui, -apple-system, "Segoe UI", Ubuntu, Roboto, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, "DejaVu Sans Mono", Consolas, monospace;
+  --head: 4.5rem; --pad: clamp(1.25rem, 4vw, 3rem); --panel: min(30rem, 40vw);
+  --ease: cubic-bezier(.16, 1, .3, 1);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 112.5%; }
+body { font-family: var(--sans); color: var(--ink); background: var(--paper); line-height: 1.6; overflow-x: hidden; }
+a { color: inherit; text-underline-offset: .2em; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+:focus-visible { outline: 3px solid #1a5fd0; outline-offset: 3px; }
+[hidden] { display: none !important; }
+
+header { position: fixed; inset: 0 0 auto 0; height: var(--head); z-index: 30; display: flex; align-items: center; justify-content: space-between; padding: 0 var(--pad); background: var(--paper); }
+.name { font-size: 1.25rem; font-weight: 300; letter-spacing: .02em; text-decoration: none; }
+.tools { display: flex; align-items: center; gap: .75rem; }
+#lang { font-family: var(--mono); font-size: .9rem; padding: .5rem .6rem; }
+#burger { width: 2.75rem; height: 2.75rem; display: grid; place-content: center; gap: 6px; }
+#burger span { display: block; width: 26px; height: 2px; background: var(--ink); transition: transform .35s var(--ease), opacity .2s; }
+#burger[aria-expanded="true"] span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+#burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+#burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+#menu { position: fixed; inset: var(--head) 0 0 0; z-index: 25; background: var(--paper); padding: 2rem var(--pad); display: flex; flex-direction: column; align-items: flex-end; gap: .5rem; }
+#menu a { font-size: 2rem; font-weight: 300; text-decoration: none; padding: .25rem 0; }
+#menu a[aria-current="page"] { text-decoration: underline; }
+
+main { padding: calc(var(--head) + 1.5rem) var(--pad) 4rem; transition: padding-right .45s var(--ease); }
+.intro { max-width: 62rem; margin: 0 auto 2rem; font-size: 1.35rem; font-weight: 300; line-height: 1.45; }
+.grid { max-width: 62rem; margin: 0 auto; display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.tile { aspect-ratio: 1; text-align: left; border: 1px solid var(--line); padding: 1.25rem; display: flex; flex-direction: column; justify-content: space-between; gap: .75rem; font-family: var(--mono); overflow: hidden; transition: border-color .3s, transform .45s var(--ease); animation: rise .6s var(--ease) both; }
+.tile:hover { border-color: var(--ink); transform: translateY(-3px); }
+.tile[aria-pressed="true"] { border-color: var(--ink); border-width: 2px; }
+.tile strong { font-size: 1.05rem; }
+.tile .stack { font-size: .8rem; color: var(--soft); }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+.page { max-width: 38rem; margin: 0 auto; animation: rise .6s var(--ease) both; }
+.page h1 { font-weight: 300; font-size: 2rem; margin-bottom: 1.5rem; }
+.page p { margin-bottom: 1.25rem; }
+.page h2 { font-family: var(--mono); font-size: 1rem; margin: 2rem 0 .4rem; }
+.page ul { list-style: none; }
+.page li { padding: .6rem 0; border-bottom: 1px solid var(--line); }
+
+#panel { position: fixed; top: var(--head); right: 0; bottom: 0; width: var(--panel); z-index: 20; background: var(--paper); border-left: 1px solid var(--line); padding: 1.5rem var(--pad) 3rem; overflow-y: auto; animation: slide .45s var(--ease) both; }
+@keyframes slide { from { transform: translateX(100%); } to { transform: none; } }
+#panel h2 { font-family: var(--mono); font-size: 1.25rem; margin: 1rem 0; }
+#panel p { margin-bottom: 1rem; }
+#panel .stack { font-family: var(--mono); font-size: .85rem; color: var(--soft); }
+#panel .close { display: block; margin-left: auto; font-size: 1.75rem; width: 2.75rem; height: 2.75rem; }
+
+@media (min-width: 52rem) { body.panel-open main { padding-right: calc(var(--panel) + var(--pad)); } }
+@media (max-width: 51.99rem) { #panel { width: 100%; border-left: 0; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
