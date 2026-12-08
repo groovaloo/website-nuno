@@ -5,12 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nuno Cunha · AI Automation Developer</title>
   <meta name="description" content="AI agents with real tools: MCP, RAG and automation. Portugal, remote.">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="fonts/Geist.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <script>try { if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}</script>
 </head>
 <body>
   <header>
-    <a class="name" href="#projects">Nuno Cunha</a>
+    <a class="name" href="#projects"><svg viewBox="0 0 100 100" aria-hidden="true"><g class="n" stroke-width="6" stroke-linecap="round"><line x1="24" y1="80" x2="24" y2="20"/><line x1="24" y1="20" x2="76" y2="80"/><line x1="76" y1="80" x2="76" y2="20"/><circle cx="24" cy="80" r="9" stroke="none"/><circle cx="24" cy="20" r="9" stroke="none"/><circle cx="76" cy="80" r="9" stroke="none"/></g><circle class="dot" cx="76" cy="20" r="10"/></svg>Nuno Cunha</a>
     <div class="tools">
+      <button id="theme" type="button" aria-label="Light / dark">◐</button>
       <button id="lang" type="button"></button>
       <button id="burger" type="button" aria-controls="menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
@@ -25,5 +31,12 @@
   </noscript>
   <script src="content.js"></script>
   <script src="app.js"></script>
+  <script>
+    document.getElementById("theme").addEventListener("click", () => {
+      const light = document.documentElement.dataset.theme !== "light";
+      if (light) document.documentElement.dataset.theme = "light"; else delete document.documentElement.dataset.theme;
+      try { localStorage.setItem("theme", light ? "light" : "dark"); } catch (e) {}
+    });
+  </script>
 </body>
 </html>
