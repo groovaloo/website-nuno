@@ -40,7 +40,8 @@
       el("p", {}, el("strong", { textContent: title })),
       el("p", { textContent: body }),
       el("p", { className: "stack", textContent: project.stack.join(" · ") }),
-      project.private ? el("p", { className: "stack", textContent: t.private }) : el("p", {}, link(GH + project.id, t.code)));
+      project.private ? el("p", { className: "stack", textContent: t.private }) : el("p", {}, link(GH + project.id, t.code)),
+      project.page ? el("p", {}, link(project.page, t.page)) : "");
     panel.hidden = false;
     document.body.classList.add("panel-open");
     document.querySelector(`[data-id="${project.id}"]`).setAttribute("aria-pressed", "true");

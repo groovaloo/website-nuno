@@ -15,7 +15,7 @@ const PROJECTS = [
   { id: "trataki-mcp", stack: ["MCP", "Playwright", "Python"],
     pt: ["Serviços públicos ao alcance de um assistente", "Saber o que se passa na Segurança Social, nas Finanças ou no IEFP obriga a entrar em vários portais. Este servidor MCP dá a qualquer assistente de IA cerca de 80 ferramentas em 15 módulos, quase todas só de leitura: a pessoa faz sempre o login, as sessões são cifradas e nada paga ou submete sem um pedido expresso; pagar um plano de dívida inteiro está bloqueado no código. Produto autónomo, com 13 testes automáticos."],
     en: ["Public services within an assistant's reach", "Checking on Social Security, taxes or the job centre means logging into several portals. This MCP server gives any AI assistant about 80 tools in 15 modules, almost all read-only: the person always logs in, sessions are encrypted and nothing pays or submits without an explicit request; paying off a whole debt plan is blocked in code. A standalone product with 13 automated tests."] },
-  { id: "mecano-ia", stack: ["Telegram", "MCP", "n8n"],
+  { id: "mecano-ia", page: "https://groovaloo.github.io/mecano-ia/", stack: ["Telegram", "MCP", "n8n"],
     pt: ["Secretária virtual para oficinas", "Numa oficina, o telefone toca quando estão todos a trabalhar. Hoje a Sofia atende os clientes no Telegram, por texto ou voz, e serve várias oficinas com os dados de cada uma separados e cifrados. Está em desenvolvimento o acesso por WhatsApp e por chamada telefónica, os canais que os clientes usam de facto. Testada numa oficina-piloto; há uma proposta de licença em análise no setor automóvel."],
     en: ["Virtual receptionist for car workshops", "In a workshop, the phone rings while everyone is busy. Today Sofia answers customers on Telegram, by text or voice, and serves several workshops with each one's data kept separate and encrypted. Access by WhatsApp and by phone call, the channels customers actually use, is under development. Tested in a pilot workshop; a licence proposal is under review in the automotive sector."] },
   { id: "carreira-rag", stack: ["RAG", "LangGraph", "FastAPI"],
@@ -37,7 +37,7 @@ const PROJECTS = [
 
 const TEXT = {
   pt: {
-    other: "EN", otherLabel: "Switch to English", menu: "Menu", close: "Fechar", code: "Ver o código no GitHub", private: "Código privado (em curso)",
+    other: "EN", otherLabel: "Switch to English", menu: "Menu", close: "Fechar", code: "Ver o código no GitHub", page: "Ver a página da Sofia", private: "Código privado (em curso)",
     nav: { projects: "Projetos", about: "Sobre mim", skills: "Competências", contact: "Contacto" },
     intro: "Construo agentes de IA e automações que trabalham com ferramentas reais, com testes e regras de segurança no código.",
     about: [
@@ -54,7 +54,7 @@ const TEXT = {
     contact: "Procuro um contrato de trabalho remoto, no fuso horário europeu. Contacta-me pelo LinkedIn.",
   },
   en: {
-    other: "PT", otherLabel: "Mudar para português", menu: "Menu", close: "Close", code: "See the code on GitHub", private: "Private code (in progress)",
+    other: "PT", otherLabel: "Mudar para português", menu: "Menu", close: "Close", code: "See the code on GitHub", page: "See Sofia's page", private: "Private code (in progress)",
     nav: { projects: "Projects", about: "About me", skills: "Skills", contact: "Contact" },
     intro: "I build AI agents and automations that work with real tools, with tests and safety rules enforced in code.",
     about: [
