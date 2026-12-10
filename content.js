@@ -6,6 +6,9 @@ const PROJECTS = [
   { id: "balcao-mcp", stack: ["MCP", "guardrails", "Python"],
     pt: ["Um assistente de IA que não se deixa enganar", "Um assistente que trabalha num portal tem de mexer em dados sem ser manipulado. Construí-o com um servidor MCP e regras no código: nenhuma alteração sensível acontece sem aprovação de uma pessoa, mesmo perante instruções escondidas. Comparei cinco modelos em 20 cenários de teste."],
     en: ["An AI assistant that can't be talked into mistakes", "An assistant working in a portal has to change data without being manipulated. I built it with an MCP server and rules enforced in code: no sensitive change happens without a person's approval, even when hidden instructions appear. I compared five models across 20 test scenarios."] },
+  { id: "contabil-ia", private: true, stack: ["e-Fatura", "MCP", "Python"],
+    pt: ["Um estagiário de contabilidade feito com IA", "Num gabinete pequeno perdem-se horas com tarefas repetidas, como resolver as faturas pendentes no e-Fatura de cada cliente. Aqui a IA lê a exportação do e-Fatura, propõe o setor de cada fatura com o motivo, pergunta quando não tem a certeza e nunca submete nada no portal. Em curso. Testado com dados reais: 70 faturas classificadas depois de uma pessoa aprovar."],
+    en: ["An accounting intern built with AI", "In a small accounting firm, hours go into repetitive tasks such as resolving each client's pending invoices in e-Fatura, the Portuguese tax portal. Here the AI reads the e-Fatura export, proposes the sector for each invoice with the reason, asks when it is not sure and never submits anything to the portal. In progress. Tested on real data: 70 invoices classified after a person approved."] },
   { id: "faturas-ia", stack: ["LLM local", "OCR", "Python"],
     pt: ["Faturas lidas pela IA, aprovadas por uma pessoa", "Passar faturas à mão para a contabilidade é lento, e deixar uma IA gravá-las sozinha é arriscado. Aqui a IA só lê o PDF ou a fotografia; o código confere o NIF, as taxas de IVA de cada região e as somas, e nada é gravado sem uma pessoa aprovar. Corre num modelo local, sem custos. Em 30 faturas de teste: 28 com todos os campos certos e os 11 erros plantados apanhados."],
     en: ["Invoices read by AI, approved by a person", "Typing invoices into the accounts by hand is slow, and letting an AI save them on its own is risky. Here the AI only reads the PDF or photo; code checks the tax number, the VAT rates for each region and the totals, and nothing is saved until a person approves. It runs on a local model at no cost. On 30 test invoices: 28 with every field right and all 11 planted errors caught."] },
@@ -34,7 +37,7 @@ const PROJECTS = [
 
 const TEXT = {
   pt: {
-    other: "EN", otherLabel: "Switch to English", menu: "Menu", close: "Fechar", code: "Ver o código no GitHub",
+    other: "EN", otherLabel: "Switch to English", menu: "Menu", close: "Fechar", code: "Ver o código no GitHub", private: "Código privado (em curso)",
     nav: { projects: "Projetos", about: "Sobre mim", skills: "Competências", contact: "Contacto" },
     intro: "Construo agentes de IA e automações que trabalham com ferramentas reais, com testes e regras de segurança no código.",
     about: [
@@ -51,7 +54,7 @@ const TEXT = {
     contact: "Procuro um contrato de trabalho remoto, no fuso horário europeu. Contacta-me pelo LinkedIn.",
   },
   en: {
-    other: "PT", otherLabel: "Mudar para português", menu: "Menu", close: "Close", code: "See the code on GitHub",
+    other: "PT", otherLabel: "Mudar para português", menu: "Menu", close: "Close", code: "See the code on GitHub", private: "Private code (in progress)",
     nav: { projects: "Projects", about: "About me", skills: "Skills", contact: "Contact" },
     intro: "I build AI agents and automations that work with real tools, with tests and safety rules enforced in code.",
     about: [
