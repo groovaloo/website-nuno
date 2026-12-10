@@ -38,6 +38,7 @@ header { position: fixed; inset: 0 0 auto 0; height: var(--head); z-index: 30; d
 
 main { padding: calc(var(--head) + 1.5rem) var(--pad) 4rem; transition: padding-right .45s var(--ease); }
 .intro { max-width: 62rem; margin: 0 auto 2rem; font-size: 1.35rem; font-weight: 300; line-height: 1.45; }
+.group { max-width: 62rem; margin: 2rem auto .75rem; font-family: var(--mono); font-size: .85rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--soft); }
 .grid { max-width: 62rem; margin: 0 auto; display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
 .tile { aspect-ratio: 1; text-align: left; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1.25rem; display: flex; flex-direction: column; justify-content: space-between; gap: .75rem; font-family: var(--mono); overflow: hidden; transition: border-color .3s, transform .45s var(--ease); animation: rise .6s var(--ease) both; }
 .tile:hover { border-color: var(--accent); transform: translateY(-3px); }

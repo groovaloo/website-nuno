@@ -48,18 +48,23 @@
     close.focus({ preventScroll: true });
   }
 
+  const grid = (lista) => el("div", { className: "grid" }, ...lista.map((p) => {
+    const tile = el("button", { type: "button", className: "tile", onclick: () => openPanel(p) },
+      el("strong", { textContent: p.id }),
+      el("span", { textContent: p[lang][0] }),
+      el("span", { className: "stack", textContent: p.stack.join(" · ") }));
+    tile.dataset.id = p.id;
+    tile.setAttribute("aria-pressed", "false");
+    return tile;
+  }));
+
   const views = {
     projects: (t) => [
       el("p", { className: "intro", textContent: t.intro }),
-      el("div", { className: "grid" }, ...PROJECTS.map((p) => {
-        const tile = el("button", { type: "button", className: "tile", onclick: () => openPanel(p) },
-          el("strong", { textContent: p.id }),
-          el("span", { textContent: p[lang][0] }),
-          el("span", { className: "stack", textContent: p.stack.join(" · ") }));
-        tile.dataset.id = p.id;
-        tile.setAttribute("aria-pressed", "false");
-        return tile;
-      })),
+      el("h2", { className: "group", textContent: t.featured }),
+      grid(PROJECTS.filter((p) => p.featured)),
+      el("h2", { className: "group", textContent: t.others }),
+      grid(PROJECTS.filter((p) => !p.featured)),
     ],
     about: (t) => [el("article", { className: "page" },
       el("h1", { textContent: t.nav.about }),
