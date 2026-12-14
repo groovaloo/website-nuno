@@ -18,6 +18,9 @@ const PROJECTS = [
   { id: "sofia-processos", stack: ["BPMN", "Camunda 8", "OpenAPI"],
     pt: ["Análise de sistemas de uma automação real", "Antes de mudar uma automação é preciso saber como ela se comporta de facto. Peguei na Sofia e fiz o trabalho de um analista de sistemas: o processo atual documentado a partir do código (decisões, regras, exceções e 7 lacunas), um modelo BPMN pronto para o Camunda 8, o contrato OpenAPI do webhook para o CRM e dois pedidos de alteração com regras de negócio, critérios de aceitação e tarefas para a equipa. O contrato foi escrito por um modelo pequeno e revisto por um modelo grande, com a comparação documentada."],
     en: ["Systems analysis of a real automation", "Before changing an automation you need to know how it really behaves. I took Sofia and did a systems analyst's work: the current process documented from the code (decisions, rules, exceptions and 7 gaps), a BPMN model ready for Camunda 8, the OpenAPI contract for the CRM webhook and two change requests with business rules, acceptance criteria and tasks for the team. The contract was drafted by a small model and reviewed by a large one, with the comparison documented."] },
+  { id: "ml-lora", private: true, stack: ["LoRA", "Qwen", "scikit-learn"],
+    pt: ["Treinar e medir modelos, com os limites à vista", "Para medir o que o fine-tuning realmente dá, treinei com LoRA dois modelos pequenos (0,5B e 1,5B) a responder em português de Portugal e comparei-os, em 34 perguntas novas, com o modelo sem treino e com um prompt de regras. Os brasileirismos desceram de 50 % para 0–3 % (com o prompt, só para cerca de 20 %). Mas as curvas mostraram overfitting a partir da volta 2 e a medida era generosa, por isso na Sofia mantenho o modelo grande com regras, testes e guardas. Inclui também ML clássico: métricas, validação cruzada e fuga de dados."],
+    en: ["Training and measuring models, limits in plain sight", "To measure what fine-tuning really gives, I trained two small models (0.5B and 1.5B) with LoRA to answer in European Portuguese and compared them, on 34 new questions, with the untuned model and with a rules prompt. Brazilianisms fell from 50% to 0\u20133% (only to about 20% with the prompt). But the curves showed overfitting after round 2 and the metric was generous, so Sofia keeps the large model with rules, tests and guards. Also includes classic ML: metrics, cross-validation and data leakage."] },
   { id: "carreira-rag", stack: ["RAG", "LangGraph", "FastAPI"],
     pt: ["Respostas a partir de documentos, com fontes", "Perguntar a um modelo sobre documentos próprios só serve se a resposta disser de onde veio. Pesquisa vetorial com um modelo local, respostas com a fonte, avaliação da qualidade da pesquisa e um agente LangGraph. Corre em Docker, com testes."],
     en: ["Answers from documents, with sources", "Asking a model about your own documents only helps if the answer says where it came from. Vector search with a local model, answers that cite their source, retrieval quality evaluation and a LangGraph agent. Runs in Docker, with tests."] },
@@ -51,7 +54,7 @@ const TEXT = {
       "Procuro um contrato remoto numa empresa que queira pôr a IA a trabalhar nos seus processos.",
     ],
     skills: [
-      ["Agentes de IA", "MCP, RAG, LangGraph, OpenAI Agents SDK, avaliação e comparação de modelos."],
+      ["Agentes de IA", "MCP, RAG, LangGraph, OpenAI Agents SDK, avaliação e comparação de modelos, fine-tuning com LoRA."],
       ["Automação", "Python, TypeScript, Playwright, n8n, FastAPI, Docker."],
       ["Qualidade e segurança", "Testes automáticos, integração contínua no GitHub, aprovação humana e regras de segurança no código."],
       ["Gestão", "Orientação de modelos e agentes, planeamento, controlo de qualidade, direção de equipas e operações."],
@@ -70,7 +73,7 @@ const TEXT = {
       "I am looking for a remote position with a company that wants to put AI to work in its processes.",
     ],
     skills: [
-      ["AI agents", "MCP, RAG, LangGraph, OpenAI Agents SDK, model evaluation and comparison."],
+      ["AI agents", "MCP, RAG, LangGraph, OpenAI Agents SDK, model evaluation and comparison, LoRA fine-tuning."],
       ["Automation", "Python, TypeScript, Playwright, n8n, FastAPI, Docker."],
       ["Quality and safety", "Automated tests, continuous integration on GitHub, human approval and safety rules in code."],
       ["Management", "Directing models and agents, planning, quality control, leading teams and operations."],
