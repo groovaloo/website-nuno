@@ -50,7 +50,7 @@ const TEXT = {
     others: "Outros projetos",
     about: [
       "Desenvolvo agentes de IA e automações para trabalho real: atendimento a clientes, consulta de dados, produção de áudio e vídeo. Cada projeto tem testes e regras de segurança escritas no código, não apenas no prompt.",
-      "Antes da IA, dirigi equipas e operações na indústria, na hotelaria e no turismo, sempre com a informática como ferramenta. É essa experiência que uso para orientar modelos: instruções claras, o modelo certo para cada tarefa, verificação do resultado e decisão.",
+      "Programo desde miúdo, em BASIC no ZX Spectrum, e sempre gostei de design. Entrei na Casa da Moeda aos 16 anos e, quando a empresa se informatizou, fui escolhido para chefiar uma divisão (Planeamento e Controlo de Qualidade), com cerca de 300 pessoas. Mais tarde construí e dirigi um hotel de 5 estrelas no Funchal. Depois de formação em marketing digital, passei anos a criar websites (HTML, CSS, JavaScript, WordPress). Quando apareceu o GPT-2, comecei a interessar-me por IA, e hoje trabalho todos os dias com modelos como o Claude. Fui sempre adotando as ferramentas que apareciam e aceleravam o trabalho; com a IA faço o mesmo. Gerir pessoas ensinou-me o que uso agora com os modelos: instruções claras, o modelo certo para cada tarefa, verificação do resultado e decisão.",
       "Procuro um contrato remoto numa empresa que queira pôr a IA a trabalhar nos seus processos.",
     ],
     skills: [
@@ -69,7 +69,7 @@ const TEXT = {
     others: "Other projects",
     about: [
       "I build AI agents and automations for real work: customer service, data lookup, audio and video production. Every project has tests and safety rules written into the code, not just the prompt.",
-      "Before AI, I led teams and operations in industry, hospitality and tourism, always with computing as a tool. That experience is how I direct models: clear instructions, the right model for each task, checking the result and making the call.",
+      "I have been programming since I was a kid, in BASIC on a ZX Spectrum, and I have always liked design. I joined the Portuguese national mint (Casa da Moeda) at 16 and, when the company was computerised, I was chosen to head a division (Planning and Quality Control) of about 300 people. Later I built and ran a 5-star hotel in Funchal. After training in digital marketing, I spent years building websites (HTML, CSS, JavaScript, WordPress). When GPT-2 appeared, I became interested in AI, and today I work with models like Claude every day. I have always adopted the tools that appeared and made work faster; with AI I do the same. Managing people taught me what I use now with models: clear instructions, the right model for each task, checking the result, and deciding.",
       "I am looking for a remote position with a company that wants to put AI to work in its processes.",
     ],
     skills: [
