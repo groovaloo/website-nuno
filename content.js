@@ -59,6 +59,7 @@ const TEXT = {
       ["Qualidade e segurança", "Testes automáticos, integração contínua no GitHub, aprovação humana e regras de segurança no código."],
       ["Gestão", "Orientação de modelos e agentes, planeamento, controlo de qualidade, direção de equipas e operações."],
     ],
+    training: { title: "Formação", text: "Claude Code 101, Claude Academy (Anthropic), dezembro de 2026.", url: "https://academy.claude.com/badges/a13af6d3-26d6-44fd-bb25-bed13ff6c727", link: "Ver o distintivo" },
     contact: "Procuro um contrato de trabalho remoto, no fuso horário europeu. Contacta-me pelo LinkedIn.",
   },
   en: {
@@ -78,6 +79,7 @@ const TEXT = {
       ["Quality and safety", "Automated tests, continuous integration on GitHub, human approval and safety rules in code."],
       ["Management", "Directing models and agents, planning, quality control, leading teams and operations."],
     ],
+    training: { title: "Training", text: "Claude Code 101, Claude Academy (Anthropic), December 2026.", url: "https://academy.claude.com/badges/a13af6d3-26d6-44fd-bb25-bed13ff6c727", link: "View badge" },
     contact: "I am looking for a remote employment contract in European time zones. Reach me on LinkedIn.",
   },
 };
